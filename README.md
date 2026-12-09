@@ -20,9 +20,9 @@ Full-stack developer who enjoys building fast, local-first tools and polished we
 
 ## 🚀 Projects
 
-- 🏇 **[SabioChess](https://github.com/IrishJohnDeRoxas/sabiochess)** — free, fast, local-first chess analysis platform and Chrome extension powered by Stockfish WASM. Instant game review & CAPS accuracy. → [sabiochess.com](https://sabiochess.com)
-- ⚙️ **[MethodRunner](https://github.com/IrishJohnDeRoxas/MethodRunner)** — C#
-- 📖 **[Pento](https://github.com/IrishJohnDeRoxas/Pento)** — my take on *Programming Phoenix LiveView*, built in Elixir
+- 🏇 **[SabioChess](https://github.com/IJDeRoxas/sabiochess)** — free, fast, local-first chess analysis platform and Chrome extension powered by Stockfish WASM. Instant game review & CAPS accuracy. → [sabiochess.com](https://sabiochess.com)
+- ⚙️ **[MethodRunner](https://github.com/IJDeRoxas/MethodRunner)** — C#
+- 📖 **[Pento](https://github.com/IJDeRoxas/Pento)** — my take on *Programming Phoenix LiveView*, built in Elixir
 
 ## 🌐 Portfolio
 
@@ -31,4 +31,4 @@ Check out my portfolio site → **[portfolio.irishjohnderoxas.workers.dev](https
 ## 📫 Find Me
 
 - LinkedIn: [irish-john-de-roxas](https://www.linkedin.com/in/irish-john-de-roxas-2511822bb/)
-- GitHub: [@IrishJohnDeRoxas](https://github.com/IrishJohnDeRoxas)
+- GitHub: [@IJDeRoxas](https://github.com/IJDeRoxas)
