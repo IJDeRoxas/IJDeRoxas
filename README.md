@@ -16,6 +16,8 @@ Full-stack developer who enjoys building fast, local-first tools and polished we
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/irish-john-de-roxas-2511822bb/)
+
 ## 🚀 Projects
 
 - 🏇 **[SabioChess](https://github.com/IrishJohnDeRoxas/sabiochess)** — free, fast, local-first chess analysis platform and Chrome extension powered by Stockfish WASM. Instant game review & CAPS accuracy. → [sabiochess.com](https://sabiochess.com)
@@ -28,4 +30,5 @@ Check out my portfolio site → **[portfolio.irishjohnderoxas.workers.dev](https
 
 ## 📫 Find Me
 
+- LinkedIn: [irish-john-de-roxas](https://www.linkedin.com/in/irish-john-de-roxas-2511822bb/)
 - GitHub: [@IrishJohnDeRoxas](https://github.com/IrishJohnDeRoxas)
