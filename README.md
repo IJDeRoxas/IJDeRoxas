@@ -17,7 +17,7 @@ I write software for the web. Mostly TypeScript and Angular these days, with som
 
 - [SabioChess](https://github.com/IJDeRoxas/sabiochess) — chess analysis site and Chrome extension. Stockfish compiled to WASM runs entirely in the browser, so reviews work offline. Live at [sabiochess.com](https://sabiochess.com)
 - [MethodRunner](https://github.com/IJDeRoxas/MethodRunner) — C# utility that uses .NET Reflection to discover public static methods at runtime and run them through an interactive Spectre.Console CLI, so you can test algorithms and interview questions without touching the entry point.
-- [Pento](https://github.com/IJDeRoxas/Pento) — my way of working through *Programming Phoenix LiveView*
+- [Pento](https://github.com/IJDeRoxas/Pento) — an interactive project built while working through *Programming Phoenix LiveView*. Exploring Elixir, server-rendered interactivity, and real-time web applications.
 
 ## Elsewhere
 
